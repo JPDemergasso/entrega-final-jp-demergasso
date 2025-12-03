@@ -1,0 +1,277 @@
+/*FONTS*/
+    @import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+/*UNIVERSAL*/
+
+
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+    }
+
+
+/*HEADER*/
+
+
+      .escudo-container {
+          text-align: center;
+          background-color: #000000;
+      }
+
+      .escudo {
+          width: clamp (30px, 20%, 30%);
+      }
+
+      .menu {
+          background-color: rgb(22, 22, 22);
+      }
+
+      .lista-links {
+          list-style-type: none;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-around;
+          font-family: 'Momo Trust Display', Verdana, Tahoma, sans-serif;
+          flex-wrap: wrap;
+          font-size: 30px;
+      }
+
+      .link {
+          text-decoration: none;
+          color: #FF6200;
+          font-size: clamp(32px, 8vw,48px);
+      }
+
+
+
+
+/*MAIN*/
+
+
+      .bienvenida {
+          background-image: url(../img/background-img.jpg);
+          background-repeat: no-repeat;
+          background-size: cover;
+          background-attachment: scroll;
+          color: #ffd7be;
+          font-family: Montserrat, Verdana, Tahoma, sans-serif;
+          font-size: clamp(16px, 6vw, 40px);
+          padding: 5%;
+          font-weight:bold;
+          -webkit-text-stroke: 1px black;
+          text-align: center;
+      }
+
+      .tit-prod {
+          text-align: center;
+          font-family: 'Momo Trust Display', Verdana, Tahoma, sans-serif;
+          margin: 16px 0;
+                    font-size: clamp(32px, 8vw, 64px);
+
+      }
+
+      .prod-container {
+          display: flex;
+          justify-content: space-around;
+          flex-wrap: wrap;
+          text-align: center;
+          gap: 16px;
+          margin-bottom: 16px;
+      }
+
+      .prod-item {
+          border: 2px solid #ff6200;
+          font-family: Montserrat, Verdana, Tahoma, sans-serif;
+          border-radius: 10px;
+          padding: 2px;
+      }
+
+      .img-card {
+          width: 70%;
+          margin: 2px;
+      }
+
+      .item-tit {
+          font-weight: bold;
+          font-size: 150%;
+      }
+
+      .precio-final {
+          font-weight: 700;
+      }
+
+      .precio {
+          text-align: right;
+          margin-top: 8px;
+      }
+
+      .descuento {
+          color: green;
+          font-weight: 500;
+      }
+
+      .btn-agregar {
+          margin: 8px;
+          color:rgb(0, 0, 0);
+          border-radius: 2px;
+          font-size: 18px;
+          padding: 2px;
+          font-family: 'Momo Trust Display', Verdana, Tahoma, sans-serif;
+      }
+
+      .btn-agregar:hover {
+          background-color: rgb(22, 22, 22);
+          color: #ffd7be;
+      }
+
+      #img-card-rugby {
+        width: 200px;
+      }
+
+      #img-card-piscina {
+        width: 205px;
+      }
+
+      #img-card-entrada {
+        width: 205px;
+      }
+
+      #img-card-evento {
+        width: 205px;
+      }
+
+
+
+/*Formulario y Contacto*/
+
+
+        .contacto {
+          background-color: #000000;
+          color: #FF6200;
+        }
+
+        .tit-contacto {
+          font-size: clamp(32px, 8vw, 64px);
+          text-align: center;
+          font-family: 'Momo Trust Display', Verdana, Tahoma, sans-serif;
+        }
+
+        .subtit-contacto {
+          font-size: clamp(16px, 4vw, 24px);
+          text-align: center;
+          font-family: Roboto, Verdana, Tahoma, sans-serif;
+          margin: 16px;
+          color: white;
+        }
+
+        .form-container {
+          text-align: center;
+          padding-bottom: 16px;
+        }
+
+        .formulario {
+          background-color: white;
+          font-size: 16px;
+          border: 2px solid #FF6200;
+          border-radius: 8px;
+          width: 300px;
+          margin: auto;
+        }
+
+        input[type=text],[type=email],textarea {
+          color: rgb(0, 0, 0);
+          border: none;
+          font-size: 20px;
+          font-weight: 400;
+        }
+
+        input[type=text] {
+          margin: 32px;
+          border-bottom: 1px solid #FF6200 ;
+        }
+
+        input[type=email] {
+          margin-bottom: 32px;
+          border-bottom: 1px solid #FF6200 ;
+        }
+
+        .mensaje {
+          margin-bottom: 32px;
+          border: 1px solid #FF6200 ;
+          padding: 2px;
+          font-family: Tahoma, Verdana, sans-serif;
+        }
+
+        .btn-enviar {
+          margin-bottom: 32px;
+          padding: 8px;
+          background-color: #ff62008c;
+          color: #000000;
+          font-size: 16px;
+          border-radius: 8px;
+        }
+
+        .btn-enviar:hover {
+          background-color: #FF6200;
+        }
+
+
+
+/*FOOTER*/
+
+        .footer {
+          background-color: #ff6200 ;
+          color: white;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          align-items: center;
+        }
+
+
+        .footer-links {
+          font-family: 'Momo Trust Display', Verdana, Tahoma, sans-serif;
+          text-align: center;
+          text-decoration: none;
+        }
+
+
+        .link-footer {
+          text-decoration: none;
+          color: #ffd7be;
+        }
+
+        .link-footer:hover {
+          color: rgb(22, 22, 22);
+        }
+
+        .footer-redes {
+          text-decoration: none;
+          color: #ffd7be;
+        }
+
+        .footer-redes:hover {
+          color: rgb(22, 22, 22);
+        }
+
+        .lista-footer-links {
+          list-style-type: none;
+
+        }
+
+
+/*MEDIA QUERYS*/
+
+
+        @media screen and (max-width: 720px) {
+        .footer {
+          flex-direction: column;
+          text-align: center;
+        }
+        }
+
+        

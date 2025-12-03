@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login - Olivos Rugby Club</title>
+  <link rel="stylesheet" href="css/index.css">
+          <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.3.0/css/all.min.css">
+
+</head>
+<body>
+  <header>
+    <div class="titulo"><h1>Olivos Rugby Club</h1></div>
+    
+    <div class="subtitulo"><p>Antes de ingresar al Sitio, le solicitamos inicie sesión para cersiorarnos de quién es.</p></div>
+  </header>
+
+
+  <main>
+    <section id="errores">      
+        <div id="empty_email_error" class="error"></div>
+
+        <div id="empty_psw_error" class="error"></div>
+
+        <div id="login_error_error" class="error"></div>
+    </section>
+    
+    <section class="login" id="contacto">
+
+        <div class="form-container">
+
+        <form id="form_login" novalidate>
+            
+            <input id="id_mail" class="campo-login" type="email" placeholder="Ingrese su correo electrónico"> <br>
+            <input id="id_psw" class="campo-login" type="password" name="pass" id="pass" placeholder="Ingrese su contraseña"> <br>
+            <button type="button" class="btn-enviar" id="btn_login">Ingresar</button>
+
+        </form></div>
+
+
+
+  </main>
+
+
+  <footer>
+            <section class="footer">
+                <div class="copyright">
+                    <p>El club se reserva el derecho de admision</p>
+                    <p>Derechos reservados a Olivos Rugby Club ©</p>
+                </div>
+
+                <div class="footer-redes">
+                    <a class="footer-redes" href="https://www.instagram.com/">
+                        <i class="fa-brands fa-instagram fa-2x"></i>
+                    </a>
+                    <a class="footer-redes" href="">
+                        <i class="fa-brands fa-tiktok fa-2x"></i>
+                    </a>
+                    <a class="footer-redes" href="">
+                        <i class="fa-brands fa-twitter fa-2x"></i>                    
+                    </a>
+                    <a class="footer-redes" href="#">
+                        <i class="fa-brands fa-whatsapp fa-2x"></i>
+                    </a>
+                </div>
+
+
+            </section>
+
+
+
+  </footer>
+
+
+  <script src="js/index.js"></script>
+</body>
+</html>

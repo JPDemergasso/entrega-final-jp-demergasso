@@ -1,0 +1,131 @@
+/*FONTS*/
+    @import url('https://fonts.googleapis.com/css2?family=Momo+Trust+Display&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+    @import url('https://fonts.googleapis.com/css2?family=DM+Serif+Text:ital@0;1&display=swap');
+
+/*UNIVERSAL*/
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/*HEADER*/
+.titulo {
+    text-align: center;
+    font-size: clamp(32px, 8vw,48px);
+    color: #FF6200;
+    background-color: #000000;
+    font-family: 'DM Serif Text', Verdana, Tahoma, sans-serif;
+}
+
+.subtitulo {
+    font-family: Montserrat, Verdana, Tahoma, sans-serif;
+    text-align: center;
+    background-color: rgb(22, 22, 22);
+    color: #ffd7be;
+    font-size: clamp(20px, 8vw,30px);
+}
+
+/*MAIN*/
+
+
+
+        .login {
+          background-color: #000000;
+          color: #FF6200;
+        }
+
+
+        .form-container {
+          text-align: center;
+          padding: 16px;
+        }
+
+        #form_login {
+          background-color: white;
+          font-size: 16px;
+          border: 2px solid #FF6200;
+          border-radius: 8px;
+          width: 300px;
+          margin: auto;
+        }
+
+        input[type=email],[type=password] {
+          color: rgb(0, 0, 0);
+          border: none;
+          font-size: 20px;
+          font-weight: 400;
+          margin: 32px;
+          border-bottom: 1px solid #FF6200 ;
+        }
+
+        .btn-enviar {
+          margin-bottom: 32px;
+          padding: 8px;
+          background-color: #ff62008c;
+          color: #000000;
+          font-size: 16px;
+          border-radius: 8px;
+        }
+
+        .btn-enviar:hover {
+          background-color: #FF6200;
+        }
+
+        #errores {
+            color: #000000;
+            font-family: Roboto, Geneva, Tahoma, sans-serif;
+            text-align: center;
+        }
+
+
+
+/*FOOTER*/
+
+
+        .footer {
+          background-color: #ff6200 ;
+          color: white;
+          display: flex;
+          flex-direction: row;
+          justify-content: space-between;
+          flex-wrap: wrap;
+          align-items: center;
+        }
+
+        .copyright {
+            font-family: Montserrat, Verdana, Tahoma, sans-serif;
+        }
+
+        .link-footer {
+          text-decoration: none;
+          color: #ffd7be;
+        }
+
+        .link-footer:hover {
+          color: rgb(22, 22, 22);
+        }
+
+        .footer-redes {
+          text-decoration: none;
+          color: #ffd7be;
+        }
+
+        .footer-redes:hover {
+          color: rgb(22, 22, 22);
+        }
+
+
+
+/*MEDIA QUERYS*/
+
+
+        @media screen and (max-width: 720px) {
+        .footer {
+          flex-direction: column;
+          text-align: center;
+        }
+        }
+
+        
